@@ -1,4 +1,4 @@
-# City Events - Sistema de Eventos em Java
+# Eventos da Cidade - Sistema de Eventos em Java
 
 Projeto desenvolvido para disciplina de Programação / Soluções Computacionais.
 
@@ -17,4 +17,5 @@ Projeto desenvolvido para disciplina de Programação / Soluções Computacionai
 - `src/repositorio/` → persistência de dados (`EventoRepositorio`)
 - `src/console/` → interface de console (`ConsoleApp`)
 - `docs/` → diagrama de classes (`diagrama-classes.png`)
+
 - `events.data` → arquivo de persistência de eventos
